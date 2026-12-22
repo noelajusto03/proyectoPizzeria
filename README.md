@@ -16,6 +16,7 @@ Mi trabajo se centró principalmente en toda la parte visual y de contenido del 
  ---
  🔗 Proyecto:    
  https://pizzeriaelvikingo.com/
+
 ⚠️ Estado actual: La página web ya no se encuentra activa debido al cierre del establecimiento. El proyecto se conserva como muestra del trabajo realizado.
  
 ---
