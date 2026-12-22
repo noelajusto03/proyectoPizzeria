@@ -1,4 +1,4 @@
-## 📈Mi proyecto más reciente.
+## 📈Mi primer proyecto para un cliente real.
 ✨    
 Hace unos meses trabajé en el desarrollo de la presencia digital de una pizzería local🍕
 
